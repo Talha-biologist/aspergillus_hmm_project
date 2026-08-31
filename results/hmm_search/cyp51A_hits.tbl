@@ -1,0 +1,13 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      results/hmm_profiles/cyp51A.hmm
+# Target file:     data/raw/aspergillus_uncharacterized.fasta
+# Option settings: hmmsearch --tblout results/hmm_search/cyp51A_hits.tbl results/hmm_profiles/cyp51A.hmm data/raw/aspergillus_uncharacterized.fasta 
+# Current dir:     /home/muhammad/project/aspergillus_hmm_project/aspergillus_hmm_project
+# Date:            Mon Aug 31 20:21:51 2026
+# [ok]
