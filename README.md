@@ -1,7 +1,6 @@
 ![Language](https://img.shields.io/badge/LANGUAGE-BASH_%7C_R-blue?style=for-the-badge)
 ![Domain](https://img.shields.io/badge/DOMAIN-EVOLUTIONARY_GENOMICS-success?style=for-the-badge)
 ![Method](https://img.shields.io/badge/METHOD-HMM_%7C_MAXIMUM_LIKELIHOOD-orange?style=for-the-badge)
-![University](https://img.shields.io/badge/UNIV-GOETHE_FRANKFURT-darkred?style=for-the-badge)
 # Aspergillus Cyp51A Phylogenomic Pipeline
 
 ## Project Overview
